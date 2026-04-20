@@ -1,0 +1,6 @@
+{
+  "name": "market-scanner",
+  "version": "1.0.0",
+  "description": "Autonomous US stock + crypto scanner with buy/sell signal generation and position tracking",
+  "commands": ["scan", "position", "report"]
+}
